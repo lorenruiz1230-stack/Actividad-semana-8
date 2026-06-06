@@ -1,0 +1,23 @@
+📋 Qué información muestra cada comando (principales en servidores Linux, el más usado)
+ 
+ -  ls : Lista archivos y carpetas del directorio actual; muestra nombres, permisos, tamaño y fecha de modificación.
+
+ -  cd : Cambia de carpeta; indica la ruta donde te ubicas dentro del sistema.
+
+ -  pwd : Muestra la ruta completa y exacta del directorio donde estás trabajando.
+
+ -  df -h : Espacio de almacenamiento: cuánto disco hay, cuánto se usa y cuánto queda libre en cada unidad.
+
+ -  free -h : Estado de la memoria RAM: total, usada, libre y memoria en caché.
+
+ -  top  /  htop : Procesos activos, uso del procesador (CPU), memoria, usuarios que los ejecutan y consumo de recursos en tiempo real.
+
+ -  ip a  /  ifconfig : Datos de red: direcciones IP, interfaces activas, máscaras de red y estado de conexión.
+
+ -  netstat  /  ss : Conexiones abiertas, puertos en uso, servicios escuchando y conexiones establecidas con otros equipos.
+
+ -  uptime : Tiempo que lleva encendido el servidor, carga del sistema y cantidad de usuarios conectados.
+
+ -  cat /etc/os-release : Versión y nombre del sistema operativo instalado.
+
+ -  who  /  w : Quién está conectado al servidor, desde dónde y qué está haciendo.

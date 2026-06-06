@@ -1,0 +1,9 @@
+1. Verificación de identidad y acceso seguro: Usar contraseñas fuertes, autenticación en dos pasos y confirmar que cada usuario sea quien dice ser, para evitar intrusos o cuentas falsas.
+
+2. Protección y cifrado de datos: Toda la información personal, opiniones o aportes se guardan y transmiten cifrados, así nadie puede leerla ni robarla si interceptan la conexión.
+
+3. Permisos diferenciados: Definir qué puede hacer cada persona (leer, escribir, editar, administrar) según su rol; así solo quienes deben hacerlo pueden modificar configuraciones o contenido clave.
+
+4. Copias de seguridad frecuentes: Guardar copias de toda la información en lugares seguros y distintos, para recuperar todo si hay fallos, ataques o pérdida de datos.
+
+5. Actualizaciones y monitoreo constante: Mantener el sistema, programas y herramientas siempre actualizados, y revisar la actividad para detectar movimientos extraños o intentos de ataque a tiempo.

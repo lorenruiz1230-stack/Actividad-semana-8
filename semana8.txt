@@ -1,0 +1,5 @@
+1. Usar contraseñas seguras y únicas: Combinar letras, números y símbolos, y no repetir la misma clave en distintas plataformas; esto evita que accedan a tu cuenta si una es vulnerada.
+
+2. Activar la autenticación en dos pasos: Añadir una segunda verificación (código por mensaje, correo o aplicación) para que, aunque se sepan tu contraseña, no puedan entrar sin ese código extra.
+
+3. No compartir datos sensibles públicamente: Evitar publicar o enviar información como documentos, direcciones, números de contacto o detalles personales en espacios abiertos o conversaciones no seguras.
